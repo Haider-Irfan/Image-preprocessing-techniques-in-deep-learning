@@ -5,6 +5,7 @@ import cv2
 
 
 def preprocess_image(img):
+    
     """Applies the chain of 5 preprocessing techniques."""
     
     # 1. RESIZE (32x32 → 64x64)
@@ -29,7 +30,7 @@ def preprocess_image(img):
 
 
 
-df = pd.read_csv("path/train.csv")
+df = pd.read_csv("path/train.csv") # Add dataset file path
 
 
 IMG_INDEX = 0
